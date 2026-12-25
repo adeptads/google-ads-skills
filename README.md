@@ -139,9 +139,9 @@ Use a UTF-8 CSV or TSV with search term, clicks, cost and conversions. Include t
 
 ## Practice with the AdeptAds blog
 
-- **Plan the bike shop campaign.** After [what to automate in Google Ads setup](https://www.adeptads.ai/blog/13-google-ads-campaign-setup-automation?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=readme_blog), draft a repair ad with **Campaign brief** and **Ad copy**. Which client answer would add searches for replacement parts?
-- **Separate shoppers from repair customers.** After [the agency workflow](https://www.adeptads.ai/blog/15-ai-google-ads-campaign-generator-for-agencies?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=readme_blog), use **Negative keywords**. Would excluding “brake pads” block “brake pads installed near me”?
-- **Decide what needs a human check.** After [where judgment matters in PPC](https://www.adeptads.ai/blog/10-ai-driven-ppc?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=readme_blog), explain the florist’s higher cost per inquiry with **Weekly report**. That sample is separate from the search terms one.
+- **Plan the bike shop campaign.** After [what our setup test covered](https://www.adeptads.ai/blog/13-google-ads-campaign-setup-automation?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=readme_blog), draft a repair ad with **Campaign brief** and **Ad copy**. Which client answer would add searches for replacement parts?
+- **Separate shoppers from repair customers.** After [the bike shop example](https://www.adeptads.ai/blog/google-ads-campaign-example-bike-shop?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=readme_blog), use **Negative keywords**. Would excluding “brake pads” block “brake pads installed near me”?
+- **Decide what needs a human check.** After [what to check when an inquiry costs more](https://www.adeptads.ai/blog/cost-per-lead-increased-google-ads?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=readme_blog), explain the florist’s higher cost per inquiry with **Weekly report**. That sample is separate from the search terms one.
 
 ## Questions
 
