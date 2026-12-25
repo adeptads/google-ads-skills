@@ -1,11 +1,11 @@
 ---
 name: google-ads-budget-pacing
-description: Check Google Ads spend against a fixed period budget and estimate the remaining daily allowance from closed daily rows. Use for underdelivery or overrun risk. Use budget scenarios for a future allocation decision.
+description: Check spend to date against a fixed budget. Use when asked "are we on pace" or "will we overspend this month".
 ---
 
 # Check whether spend is on course
 
-Work offline. Ask for the owner's authorized period budget, currency, start and end dates, account time zone, latest fully closed date and tolerance for a deviation. The budget here is a planning limit over the full period. A Google Ads average daily budget is a different input.
+Work offline. Ask for the owner's authorized period budget, currency, start and end dates, account time zone, latest fully closed date and tolerance for a deviation. The budget here is a planning limit over the full period. A Google Ads average daily budget is a different input. Google can spend [up to twice that amount in a day and up to 30.4 times it in a month](https://support.google.com/google-ads/answer/2375423?hl=en).
 
 ## Reconcile daily costs
 

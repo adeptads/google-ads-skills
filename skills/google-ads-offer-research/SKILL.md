@@ -1,6 +1,6 @@
 ---
 name: google-ads-offer-research
-description: Extract a usable Google Search offer inventory from business notes, product pages and approved sales materials. Use before keyword selection when the services, audience or commercial boundaries are unclear. For checking finished copy use claim review.
+description: List what a business sells, to whom and on what terms from its site and notes. Use when asked "what can we advertise".
 ---
 
 # Establish what the business can sell

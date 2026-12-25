@@ -1,6 +1,6 @@
 ---
 name: google-ads-geo-performance
-description: Evaluate Google Ads spend and qualified outcomes by location against a service area. Use to investigate geographic leakage and candidate expansion regions. Use campaign localization for language choices and the campaign builder for new plans.
+description: Compare spend and qualified leads by city, region or country. Use when asked "which locations work" or "why clicks from outside my area".
 ---
 
 # Check whether a location can produce a customer

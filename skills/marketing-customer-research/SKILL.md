@@ -1,6 +1,6 @@
 ---
 name: marketing-customer-research
-description: Turn redacted interviews, sales notes and support conversations into buyer needs, objections and language for campaign briefs. Use marketing-brand-monitoring for public issue triage and marketing-message-testing for evaluating experimental outcomes.
+description: Turn interviews, sales calls and support chats into buyer needs, objections and wording. Use when asked "what do our customers care about".
 ---
 
 # Turn customer evidence into a campaign decision

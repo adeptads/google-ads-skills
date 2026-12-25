@@ -1,6 +1,6 @@
 ---
 name: marketing-audience-overlap
-description: "Estimate pairwise audience duplication from aggregate reach for two ad sets and their union. Use for overlap, not conversion deduplication or frequency trends."
+description: Calculate how much two ad audiences overlap from reach figures. Use when asked "are my ad sets reaching the same people".
 ---
 
 # Quantify duplicated reach without identifying people

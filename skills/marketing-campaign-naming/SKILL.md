@@ -1,6 +1,6 @@
 ---
 name: marketing-campaign-naming
-description: Design a consistent campaign naming convention and a reversible, ID-based rename crosswalk for advertising accounts. Use for taxonomy migrations, customer handoffs and reporting cleanup. Produces a plan without renaming live assets.
+description: Design a campaign naming convention and a reversible rename list. Use when asked "how should we name campaigns".
 ---
 
 # Make campaign names readable without breaking identity

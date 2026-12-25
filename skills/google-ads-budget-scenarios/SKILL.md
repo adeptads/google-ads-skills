@@ -1,6 +1,6 @@
 ---
 name: google-ads-budget-scenarios
-description: Compare Google Ads lead volumes under fixed budget options or allocate a limited increase between campaigns. Use for planning with marginal lead costs and capacity limits. Use pacing for current spend and ROAS forecasting for ecommerce revenue.
+description: Estimate leads at different Google Ads budgets. Use when asked "what if we add $2,000" or "which campaign gets more budget". Not for store revenue (use google-ads-roas-forecast).
 ---
 
 # Price the next leads separately from the last ones

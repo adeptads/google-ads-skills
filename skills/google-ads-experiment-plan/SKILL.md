@@ -1,6 +1,6 @@
 ---
 name: google-ads-experiment-plan
-description: Design a Google Search campaign experiment for a proposed ad, page or targeting change. Use before testing to select a comparison, primary outcome, guardrails and decision rule. For reporting completed periods use a performance report.
+description: Plan a Google Ads experiment for a bid, keyword, ad or page change, with split, metric, duration and decision rule. Use when asked "how do I test this fairly".
 ---
 
 # Plan a test that can change a decision

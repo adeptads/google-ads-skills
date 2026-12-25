@@ -1,6 +1,6 @@
 ---
 name: marketing-reddit-ads
-description: "Review Reddit Ads exports by placement and community theme. Use this for paid traffic quality rather than organic posting or identifying users."
+description: Review Reddit Ads by community, placement and lead quality. Use when asked "are Reddit ads worth it".
 ---
 
 # Separate community interest from purchase intent

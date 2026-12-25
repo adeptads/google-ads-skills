@@ -1,6 +1,6 @@
 ---
 name: marketing-content-repurposing
-description: Adapt one evidence-backed article, demo or case study into distinct channel drafts, including short video, newsletter and paid search angles. Use marketing-answer-optimization for one on-page answer or google-ads-ad-copy for a complete responsive Search ad.
+description: Turn one article, demo or case study into posts, a newsletter, a short video and ad angles. Use when asked to "repurpose this blog post".
 ---
 
 # Turn one useful result into several buyer tasks

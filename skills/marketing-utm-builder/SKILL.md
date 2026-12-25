@@ -1,6 +1,6 @@
 ---
 name: marketing-utm-builder
-description: Build UTM-tagged links from approved public URLs, campaign codes and placements. Use for a tracking link or a launch sheet. For the naming dictionary use marketing-campaign-naming, and for event verification use google-ads-conversion-audit.
+description: Build UTM-tagged links for ads, emails and posts. Use when asked to "add UTMs" or "make a tracking link".
 ---
 
 # Make campaign links the analyst can recognize

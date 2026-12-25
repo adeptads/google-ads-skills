@@ -1,6 +1,6 @@
 ---
 name: marketing-ab-test-analysis
-description: Analyze a completed randomized marketing A/B test from assignment counts and outcomes. Use to estimate lift, uncertainty and a decision against a predefined rule. Google Ads experiment planning designs future tests, and nonrandom before-and-after comparisons require descriptive reporting.
+description: Calculate lift and a confidence interval from final A/B test counts. Use when asked "is this significant" or "did B win". Not for planning a message test (use marketing-message-testing).
 ---
 
 # Read the result against the original decision rule

@@ -1,11 +1,11 @@
 ---
 name: marketing-creative-fatigue
-description: "Assess creative fatigue for a stable audience using repeated ad-level periods. Use audience-overlap for shared reach across ad sets."
+description: Check if an ad is wearing out from frequency, CTR and CPA over time. Use when asked "is this ad fatigued" or "frequency is too high".
 ---
 
 # Test whether an ad has worn out
 
-Request the same creative ID, audience, objective, placements and attribution across at least three equal, non-overlapping complete windows. Collect impressions, unique reach **within each window**, outbound clicks, spend, conversions and dates of edits. Include a stable control ad when available.
+Request the same creative ID, audience, objective, placements and attribution across at least three equal, non-overlapping complete windows, the fewest that show two changes in a row. Collect impressions, unique reach **within each window**, outbound clicks, spend, conversions and dates of edits. Include a stable control ad when available.
 
 ## Work through the decision
 

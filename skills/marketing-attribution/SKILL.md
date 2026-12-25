@@ -1,6 +1,6 @@
 ---
 name: marketing-attribution
-description: Reconcile competing conversion counts and compare how marketing channels receive credit for the same orders. Use when ad platforms disagree with analytics or CRM totals. Conversion path analysis follows event sequences, while channel mix addresses future spend.
+description: Match conversions claimed by several platforms to real orders and compare credit rules. Use when asked "Meta and Google both claim this sale" or "first or last click".
 ---
 
 # Account for every sale before dividing credit

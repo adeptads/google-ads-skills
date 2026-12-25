@@ -1,6 +1,6 @@
 ---
 name: marketing-tiktok-ads
-description: "Diagnose short-video paid delivery from TikTok ad exports, separating viewing, clicks and purchases. Use video-brief to draft replacement creative."
+description: Find where TikTok ads lose people, from first seconds to click to sale. Use when asked "audit my TikTok ads" or "views but no sales".
 ---
 
 # Locate the leak in a TikTok campaign

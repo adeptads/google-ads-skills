@@ -30,9 +30,13 @@ python3 skills/google-ads-ad-copy/scripts/check.py examples/bike-shop/ads.csv
 
 Expected headline lengths are 27, 18 and 20 for B and 20, 24 and 20 for T. Both groups have two descriptions. No length or duplicate issue should appear. A passing text check cannot verify the offer.
 
-[Full campaign worksheet](../../skills/google-ads-campaign-builder/SKILL.md) · [Illustrative browser review PDF](preview.pdf)
+[Full campaign worksheet](../../skills/google-ads-campaign-builder/SKILL.md)
 
-The PDF shows another wording of this campaign from the free preview. It illustrates review layout and is separate from the ad assets CSV.
+## See a draft laid out for review
+
+This image is a separate draft of the same brief from the AdeptAds free campaign preview, so its ad wording, keywords and page paths differ from `ads.csv` and the table above.
+
+![Review page for a fictional Austin bike shop with two ad groups, their keywords, ad previews, landing pages, negative keywords and open checks](preview.png)
 
 ## When the offer changes
 

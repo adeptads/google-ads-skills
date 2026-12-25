@@ -1,6 +1,6 @@
 ---
 name: marketing-brand-monitoring
-description: Triage a dated export of brand mentions, reviews or public posts into verified issues and response priorities. Use marketing-ai-visibility for controlled assistant prompts and marketing-customer-research for coding interviews about buyer needs.
+description: Sort brand mentions, reviews and social posts into issues and priorities. Use when asked "what are people saying about us".
 ---
 
 # Separate actionable brand mentions from repetition

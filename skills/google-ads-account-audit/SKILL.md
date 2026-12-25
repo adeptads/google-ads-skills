@@ -1,6 +1,6 @@
 ---
 name: google-ads-account-audit
-description: Triage an existing Google Ads account from campaign exports and settings. Use for a first audit or a prioritized work list across campaigns. For a single CPA jump use CPA diagnostics, and for prelaunch checks use the launch checklist.
+description: Rank what to fix first across a Google Ads account from exports. Use when asked "audit my account" or "where do I start".
 ---
 
 # Find the first decision worth making

@@ -1,6 +1,6 @@
 ---
 name: marketing-microsoft-search
-description: "Review a Microsoft Advertising Search export and a proposed Google Ads import for search intent, destination and network fit. No platform writes."
+description: Review Microsoft Advertising (Bing) results or a Google Ads import. Use when asked "should we run Bing ads".
 ---
 
 # Decide which Google Search ideas to test on Microsoft

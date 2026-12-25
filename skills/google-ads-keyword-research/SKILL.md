@@ -1,6 +1,6 @@
 ---
 name: google-ads-keyword-research
-description: Develop a prioritized Google Search keyword shortlist for an offer and market using buyer language and optional Planner or search-term data. Use for discovery before grouping. For conflicts among existing keywords use keyword overlap.
+description: Find and prioritize Search keywords for an offer and market. Use when asked for "keyword ideas" or "what should I bid on".
 ---
 
 # Find demand worth testing

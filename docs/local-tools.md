@@ -16,7 +16,17 @@ Two ads, ten assets, no count or length issues. Try duplicating one headline in 
 python3 skills/google-ads-search-terms/scripts/review.py skills/google-ads-search-terms/examples/florist-en.csv --locale en --currency USD --threshold 10
 ```
 
-Five export rows become four queries. The wedding query converts in one group. Two recruitment queries deserve $32 of review. [Localized sample files](../skills/google-ads-search-terms/examples/)
+![Terminal output for the English florist sample: a table of four searches with totals and a decision for each](../assets/search-terms-result.png)
+
+Five export rows become four searches that total $152, 54 clicks and seven conversions.
+
+- **wedding florist** is protected. It converts in Weddings and not in Delivery.
+- **flower delivery today** is protected and marked expand. It brought four conversions from 24 clicks and is not a keyword yet. Judge the counts, then take it to [Campaign expansion](../skills/google-ads-campaign-expansion/SKILL.md).
+- **Two job searches** cost $32 together without a conversion, so they are marked review.
+
+Add `--json` for the same data as JSON. The expand mark needs the report's Added/Excluded column. Without it the script says the keyword status is unknown and still gives the other decisions. [Google confirms](https://support.google.com/google-ads/answer/1722035) the word Added in all seven languages. We could not confirm the local words for None, so the sample files use the English column. If your export uses another word, pass it with `--none-label`.
+
+[Sample files in seven languages](../skills/google-ads-search-terms/examples/) · [Open a CSV in the browser analyzer](https://www.adeptads.ai/tools/google-ads-search-terms-analyzer?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=local-tools)
 
 ## 3. Check a client's weekly numbers
 
@@ -40,7 +50,7 @@ python3 skills/google-ads-budget-pacing/scripts/pace.py skills/google-ads-budget
 python3 skills/marketing-search-console-opportunities/scripts/prioritize.py skills/marketing-search-console-opportunities/examples/current.csv --previous skills/marketing-search-console-opportunities/examples/previous.csv --min-impressions 30
 ```
 
-Check that periods, country and device filters match before interpreting the list. Search Console impressions are evidence of visibility. Paid demand still needs a separate test.
+Seven rows come back as JSON. The first is “bike brake repair”, which fell from nine clicks to two. Check that periods, country and device filters match before interpreting the list. Search Console impressions are evidence of visibility. Paid demand still needs a separate test.
 
 ## 6. Build a campaign URL
 

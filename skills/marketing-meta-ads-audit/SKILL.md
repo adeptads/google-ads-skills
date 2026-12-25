@@ -1,6 +1,6 @@
 ---
 name: marketing-meta-ads-audit
-description: "Review Meta Ads delivery, traffic, landing and lead quality from exports. Use creative-fatigue for one aging ad and retargeting-window for timing."
+description: Review Facebook and Instagram ads from delivery to qualified leads. Use when asked "audit my Meta ads" or "why did Facebook leads drop".
 ---
 
 # Find the first measurable break in a Meta campaign

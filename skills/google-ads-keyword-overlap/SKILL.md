@@ -1,6 +1,6 @@
 ---
 name: google-ads-keyword-overlap
-description: Diagnose possible duplicate keywords and overlapping Google Search routes using keyword lists, settings and matched queries. Use to decide which routes to keep, consolidate or investigate. This is separate from generating exclusions.
+description: Find keywords and ad groups that cover the same searches. Use when asked "do I have duplicate keywords" or "are my ad groups competing".
 ---
 
 # Diagnose overlap without deleting good coverage

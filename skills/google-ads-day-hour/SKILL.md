@@ -1,6 +1,6 @@
 ---
 name: google-ads-day-hour
-description: Evaluate Google Ads schedules by weekday and hour using account-local reporting. Use for staffing, unanswered calls and possible schedule tests. For an unexpected daily spike use anomaly detection.
+description: Compare Google Ads results by weekday and hour. Use when asked "when should my ads run" or about an ad schedule.
 ---
 
 # Compare the hours your team can actually serve
@@ -11,8 +11,8 @@ Ask for a local export by campaign, date and hour with clicks, cost and mature o
 
 1. Confirm the [account reporting time zone](https://support.google.com/google-ads/answer/9842104). If locations differ, split them before comparing local business hours. Track daylight-saving transitions using actual dates. With weekday-only aggregates, hold local-time conclusions across a clock change.
 2. Reconcile hourly spend, clicks and outcomes with the same campaigns' daily totals. Distinguish hours excluded by the schedule from hours that were eligible but recorded zero traffic. Flag missing data. Keep call-arrival timestamps separate from the time of ad interaction.
-3. Define blocks from operational differences such as staffed, overflow and closed. Avoid testing each of 168 cells simply to find a poor one. Compare similar weekdays and weight rates by clicks. Keep scheduled online bookings separate from calls if their response windows differ.
-4. Use an agreed CPA ceiling and minimum acceptable lead volume. With no historical baseline, request a repeat across two independent mature windows before suggesting a schedule experiment. Show the effect of one additional outcome in sparse blocks. Include qualified calls or booked revenue when available.
+3. Define blocks from operational differences such as staffed, overflow and closed. Avoid testing each of the 168 weekly hours (24 × 7) simply to find a poor one. Compare similar weekdays and weight rates by clicks. Keep scheduled online bookings separate from calls if their response windows differ.
+4. Use an agreed CPA ceiling and minimum acceptable lead volume. With no historical baseline, check that the pattern repeats in a separate mature window before suggesting a schedule experiment. Show the effect of one additional outcome in sparse blocks. Include qualified calls or booked revenue when available.
 5. Estimate what restricting a block could put at risk using observed spend **and** outcomes. Budget can redistribute. Suggest a reversible coverage test first, such as routing calls or offering an online booking form. Check [strategy compatibility](https://support.google.com/google-ads/answer/2732132?hl=en) before discussing bid modifiers.
 
 ## Return

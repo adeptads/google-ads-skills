@@ -6,7 +6,7 @@ A florist has room for three more wedding consultations per week. Same-day deliv
 
 ## Read the baseline once
 
-Blended cost per inquiry was $30. The wedding subset cost $18 per inquiry. Those three leads are part of the 14. There is no evidence that moving them to a dedicated group would produce three additional leads. This example is independent of the five-row search terms exercise.
+Blended cost per inquiry was $30. The wedding subset cost $18 per inquiry. Those three leads are part of the 14. There is no evidence that moving them to a dedicated group would produce three additional leads. This example is independent of the [five-row search terms exercise](../docs/local-tools.md#2-protect-a-converting-search). The script there marks “flower delivery today” as an expansion idea. A florist with no delivery slots left would leave that search as it is.
 
 | Request | Decision | Why |
 | --- | --- | --- |
@@ -26,8 +26,8 @@ At $60, check tracking and capacity. Wait for seven full days of qualification a
 
 ## Optional connected handoff
 
-Use the [connected AdeptAds integration](https://github.com/adeptads/agent-skills) only when the owner asks. A new group is one UNIT operation. A keyword-only CONTENT expansion stays inside existing groups. Either can serve immediately in an enabled campaign. A location proposal uses TARGETING and waits for dashboard approval. Do not combine these into one approval.
+Use the [connected AdeptAds integration](https://www.adeptads.ai/guides/claude-google-ads?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=expansion-example) only when the owner asks. A new group is one UNIT operation. A keyword-only CONTENT expansion stays inside existing groups. Either can serve immediately in an enabled campaign. A location proposal uses TARGETING and waits for dashboard approval. Do not combine these into one approval.
 
 Ask for the chosen account, campaign and exact scope. After an authorized action, check the receipt and actual campaign, flag missing items and report what stayed untouched. Never retry an uncertain submission blindly.
 
-[Open the planner](../skills/google-ads-expansion-planner/SKILL.md) · [Try the expansion guide](https://www.adeptads.ai/guides/expand-google-ads-campaign)
+[Open the planner](../skills/google-ads-expansion-planner/SKILL.md) · [Try the expansion guide](https://www.adeptads.ai/guides/expand-google-ads-campaign?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=expansion-example)

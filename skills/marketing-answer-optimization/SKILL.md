@@ -1,6 +1,6 @@
 ---
 name: marketing-answer-optimization
-description: Rewrite one page section to answer a specific buyer question with accurate conditions, supporting evidence and a useful next step. Use marketing-citation-gaps to discover which evidence is missing across sources and marketing-programmatic-pages for template scale.
+description: Rewrite one page section into a clear, sourced answer. Use when asked to "optimize this for AI answers" or "write an FAQ answer".
 ---
 
 # Write an answer a reader can verify

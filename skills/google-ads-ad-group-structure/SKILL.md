@@ -1,6 +1,6 @@
 ---
 name: google-ads-ad-group-structure
-description: Organize a keyword list into Google Search campaigns and ad groups, or restructure mixed groups. Use when deciding where a search belongs and which messages, URLs and settings can be shared.
+description: Sort a keyword list into ad groups and campaigns. Use when asked "how should I group these keywords" or "should I split this ad group".
 ---
 
 # Give each ad group a job

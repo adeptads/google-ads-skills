@@ -1,6 +1,6 @@
 ---
 name: marketing-message-testing
-description: Design a controlled test of two marketing messages or assess completed variants against a predefined outcome and quality threshold. Use marketing-customer-research for discovering angles and marketing-landing-page-audit for diagnosing a single untested path.
+description: Set up a test of two messages and judge it by lead quality. Use when asked "which angle should we test". Not for significance from final counts (use marketing-ab-test-analysis).
 ---
 
 # Choose a message using qualified outcomes

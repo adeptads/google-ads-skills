@@ -1,6 +1,6 @@
 ---
 name: google-ads-negative-keywords
-description: Check proposed Google Search negative keywords against high-value searches before excluding traffic. Use for a negative list, a match-type decision or a conflict review with campaign or ad-group scope.
+description: Check a list of negative keywords against searches you want to keep. Use when asked "will this negative block good traffic". Not for finding bad searches in a report (use google-ads-search-terms).
 ---
 
 # Check who an exclusion could block
@@ -25,4 +25,4 @@ Show a row for each candidate with match type, scope, unwanted matches, protecte
 
 For a delivery florist that does not recruit through the campaign, `florist` would block “wedding florist”. Hold it. Consider `"florist jobs"` for the two job searches above, then check whether another group is actively hiring. If so, narrow the scope. Present a draft and leave changes to the advertiser.
 
-The [negative keyword generator](https://www.adeptads.ai/tools/google-ads-negative-keyword-generator) lets a reviewer compare unwanted searches and protected terms side by side.
+The [negative keyword generator](https://www.adeptads.ai/tools/google-ads-negative-keyword-generator?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=negative-keywords) lets a reviewer compare unwanted searches and protected terms side by side.

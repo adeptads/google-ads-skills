@@ -1,10 +1,10 @@
 # Choose a marketing skill
 
-Open a workflow for the inputs, decision rules and a worked example. Each pack works independently. [Installation](README.md#install) · [All skills](downloads/all-skills.zip) · [Individual ZIP files](downloads/individual-skills.zip)
+Open a workflow for the inputs, decision rules and a worked example. Each pack works independently and uploads to Claude as one plugin. [Installation](README.md#install) · [All skills](https://github.com/adeptads/google-ads-skills/releases/latest/download/all-skills.zip) · [Individual ZIP files](https://github.com/adeptads/google-ads-skills/releases/latest/download/individual-skills.zip)
 
 ## Create a campaign
 
-[Download this pack](downloads/create.zip)
+[Download this pack](https://github.com/adeptads/google-ads-skills/releases/latest/download/create.zip)
 
 | Skill | Job |
 | --- | --- |
@@ -23,7 +23,7 @@ Open a workflow for the inputs, decision rules and a worked example. Each pack w
 
 ## Expand an existing campaign
 
-[Download this pack](downloads/expand.zip)
+[Download this pack](https://github.com/adeptads/google-ads-skills/releases/latest/download/expand.zip)
 
 | Skill | Job |
 | --- | --- |
@@ -39,7 +39,7 @@ Open a workflow for the inputs, decision rules and a worked example. Each pack w
 
 ## Audit and report
 
-[Download this pack](downloads/performance.zip)
+[Download this pack](https://github.com/adeptads/google-ads-skills/releases/latest/download/performance.zip)
 
 | Skill | Job |
 | --- | --- |
@@ -60,7 +60,7 @@ Open a workflow for the inputs, decision rules and a worked example. Each pack w
 
 ## SEO and AI visibility
 
-[Download this pack](downloads/organic.zip)
+[Download this pack](https://github.com/adeptads/google-ads-skills/releases/latest/download/organic.zip)
 
 | Skill | Job |
 | --- | --- |
@@ -76,7 +76,7 @@ Open a workflow for the inputs, decision rules and a worked example. Each pack w
 
 ## Creative and customer research
 
-[Download this pack](downloads/creative.zip)
+[Download this pack](https://github.com/adeptads/google-ads-skills/releases/latest/download/creative.zip)
 
 | Skill | Job |
 | --- | --- |
@@ -90,7 +90,7 @@ Open a workflow for the inputs, decision rules and a worked example. Each pack w
 
 ## Compare channels
 
-[Download this pack](downloads/channels.zip)
+[Download this pack](https://github.com/adeptads/google-ads-skills/releases/latest/download/channels.zip)
 
 | Skill | Job |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
 name: marketing-conversion-paths
-description: Reconstruct ordered customer journeys and locate funnel drop-offs using event exports that include nonconverters. Use for step loss, retries and time to purchase. Attribution allocates credit, while a landing page audit inspects page content.
+description: Find the step where people drop out before buying, from event data. Use when asked "where do users drop off" or "how long until they buy".
 ---
 
 # Find the step where progress stops

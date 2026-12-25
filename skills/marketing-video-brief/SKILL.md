@@ -1,6 +1,6 @@
 ---
 name: marketing-video-brief
-description: Write a timed, evidence-backed shot list for a product demo, tutorial or short-form ad using approved inputs. Use marketing-creator-shortlist for selecting a creator or marketing-content-repurposing for a cross-channel plan. Text brief only, no rendering.
+description: Write a timed shot list and script for a short ad, demo or tutorial. Use when asked for a "video script" or "storyboard".
 ---
 
 # Show the buyer one decision in a short demo

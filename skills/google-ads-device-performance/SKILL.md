@@ -1,6 +1,6 @@
 ---
 name: google-ads-device-performance
-description: Compare Google Ads results across phones, computers, tablets and other device segments. Use to distinguish mobile funnel problems from traffic mix. A device-neutral CPA investigation belongs in CPA diagnostics.
+description: Compare mobile, desktop and tablet results in Google Ads. Use when asked "why doesn't mobile convert".
 ---
 
 # Find the device where customers drop out

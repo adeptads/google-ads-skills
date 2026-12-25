@@ -1,6 +1,6 @@
 ---
 name: google-ads-launch-checklist
-description: Review an unpublished or paused Google Search campaign for launch readiness using a plan, screenshots or exported settings. Use for go-live decisions and unresolved risks. The review never enables delivery.
+description: Check a draft or paused Search campaign before it goes live. Use when asked "is this ready to launch".
 ---
 
 # Decide what still blocks launch

@@ -1,6 +1,6 @@
 ---
 name: google-ads-claim-review
-description: Audit proposed Google Search ad promises against business evidence and landing pages. Use when the risk is an unsupported price, guarantee, comparison, turnaround or qualification across rotating assets.
+description: Check ad claims against the landing page and business proof. Use when asked "can we say this in the ad".
 ---
 
 # Decide which promises can survive the click

@@ -1,6 +1,6 @@
 ---
 name: marketing-programmatic-pages
-description: Decide which combinations of services, locations, industries or languages deserve distinct search pages from a structured inventory. Use before building a page template or scaling variants. Use marketing-seo-audit to diagnose already published URLs.
+description: Decide which city, service or industry pages are worth building from a template. Use when asked "should we make a page for every city".
 ---
 
 # Choose page combinations that solve different tasks

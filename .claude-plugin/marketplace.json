@@ -1,8 +1,27 @@
 {
   "name": "adeptads-marketing",
-  "description": "Free campaign creation, expansion and marketing analysis skills from AdeptAds.",
-  "owner": { "name": "AdeptAds", "url": "https://www.adeptads.ai/" },
+  "description": "Free marketing skills from AdeptAds, plus the connected plugin that builds and expands campaigns in Google Ads.",
+  "owner": {
+    "name": "AdeptAds",
+    "url": "https://www.adeptads.ai/?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=marketplace_owner"
+  },
   "plugins": [
-    { "name": "google-ads-skills", "source": "./", "description": "Plan and expand Google Ads campaigns, audit exports and write client updates." }
-  ]
+    {
+      "name": "adeptads-marketing-skills",
+      "source": "./",
+      "description": "Plan and expand Google Ads campaigns, audit exports and write client updates. No ad account needed."
+    },
+    {
+      "name": "adeptads-google-ads",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/adeptads/agent-skills.git",
+        "path": "plugins/claude/adeptads-google-ads"
+      },
+      "description": "Create and expand campaigns in your own Google Ads account. New campaigns arrive paused. Needs an AdeptAds account with trial or plan credits."
+    }
+  ],
+  "renames": {
+    "google-ads-skills": "adeptads-marketing-skills"
+  }
 }

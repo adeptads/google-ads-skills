@@ -1,6 +1,6 @@
 ---
 name: marketing-citation-gaps
-description: Trace which sources support specific claims in saved AI answers or comparison articles and find missing evidence a brand can supply. Use marketing-ai-visibility to measure mention frequency and marketing-answer-optimization to rewrite one answer.
+description: Find which sources AI answers or comparison articles cite and what proof your brand lacks. Use when asked "why does ChatGPT cite competitors". Not for counting mentions (use marketing-ai-visibility).
 ---
 
 # Find the evidence behind a recurring recommendation

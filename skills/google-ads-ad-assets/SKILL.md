@@ -1,6 +1,6 @@
 ---
 name: google-ads-ad-assets
-description: Prepare supporting Google Search assets such as sitelinks, callouts and structured snippets for a defined campaign. Use when the user wants added navigation or factual benefits around an ad. For RSA headlines and descriptions use ad copy.
+description: Write sitelinks, callouts and structured snippets. Use when asked for "ad extensions" or "sitelinks".
 ---
 
 # Add useful choices around a Search ad

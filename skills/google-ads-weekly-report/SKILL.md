@@ -1,6 +1,6 @@
 ---
 name: google-ads-weekly-report
-description: Compare two equal Google Ads periods from campaign totals or CSV. Use to calculate a weekly PPC summary. Use marketing-client-report for a letter from verified figures or google-ads-cpa-diagnostics for a deeper cost investigation.
+description: Compare two equal periods of one Google Ads account from a CSV. Use when asked for a "weekly report" or "week over week". Not for several channels (use marketing-client-report).
 ---
 
 # Explain the change a client will notice
@@ -27,4 +27,4 @@ Lead with the business outcome, explain its arithmetic, then give one check that
 
 For the sample, €600 brought in 15 wedding inquiries, down from 20. Cost per inquiry rose from €30 to €40. The florist paid €0.10 more per click and got four inquiries per 100 clicks instead of five. Check the form submissions against tracked conversions before changing targeting.
 
-The [free performance report](https://www.adeptads.ai/tools/google-ads-performance-report-generator) can turn the totals and client note into a PDF.
+The [free performance report](https://www.adeptads.ai/tools/google-ads-performance-report-generator?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=weekly-report) can turn the totals and client note into a PDF.

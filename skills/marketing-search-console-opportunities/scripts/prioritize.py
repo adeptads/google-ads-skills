@@ -77,14 +77,14 @@ def read_rows(stream):
     return data
 
 
-def decision(current, previous, minimum):
+def decision(current, previous, minimum, drop):
     if current is None:
         return "absent-current"
     if (
         previous
         and previous["impressions"] >= minimum
         and previous["clicks"] > current["clicks"]
-        and current["position"] - previous["position"] >= 3
+        and current["position"] - previous["position"] >= drop
     ):
         return "investigate-loss"
     if current["impressions"] < minimum:
@@ -96,9 +96,11 @@ def decision(current, previous, minimum):
     return "monitor" if current["clicks"] else "review-snippet"
 
 
-def prioritize(current, previous=None, minimum=30):
+def prioritize(current, previous=None, minimum=30, drop=3):
     if minimum < 1:
         raise ValueError("Use a positive impression threshold")
+    if drop <= 0:
+        raise ValueError("Use a positive position drop")
     if previous and (
         ("page" in next(iter(previous.values())))
         != ("page" in next(iter(current.values())))
@@ -111,7 +113,7 @@ def prioritize(current, previous=None, minimum=30):
         row, old = current.get(key), previous.get(key)
         result.append(
             {
-                "action": decision(row, old, minimum),
+                "action": decision(row, old, minimum, drop),
                 "query": (row or old)["query"],
                 "page": key[1],
                 "multiple_current_pages": page_count[key[0]] > 1 if key[1] else None,
@@ -142,13 +144,16 @@ if __name__ == "__main__":
     parser.add_argument("current", type=Path)
     parser.add_argument("--previous", type=Path)
     parser.add_argument("--min-impressions", type=int, default=30)
+    parser.add_argument("--min-drop", type=int, default=3)
     args = parser.parse_args()
     try:
         current = load(args.current)
         previous = load(args.previous) if args.previous else None
         print(
             json.dumps(
-                prioritize(current, previous, args.min_impressions),
+                prioritize(
+                    current, previous, args.min_impressions, args.min_drop
+                ),
                 default=str,
                 ensure_ascii=False,
                 indent=2,

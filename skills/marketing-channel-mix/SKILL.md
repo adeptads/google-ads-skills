@@ -1,6 +1,6 @@
 ---
 name: marketing-channel-mix
-description: Plan a marketing budget across channels under a fixed total, channel commitments and uncertain incremental returns. Use attribution for assigning sales credit and Google Ads budget scenarios for allocations inside one ad account.
+description: Plan how to split a marketing budget between channels. Use when asked "should we move money from Google to Meta".
 ---
 
 # Decide whether to move the next spend block

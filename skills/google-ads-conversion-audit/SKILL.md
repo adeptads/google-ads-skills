@@ -1,6 +1,6 @@
 ---
 name: google-ads-conversion-audit
-description: Diagnose discrepancies between real business outcomes, Google Ads conversions and analytics events. Use for signup tracking, duplicate tag or import paths, missing attribution and validation plans. This is a read-only audit.
+description: Find why Google Ads conversions don't match GA4, the CRM or real sales. Use when asked "is my tracking broken" or "conversions are counted twice".
 ---
 
 # Follow a conversion from intent to confirmation

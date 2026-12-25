@@ -1,6 +1,6 @@
 ---
 name: google-ads-cpa-diagnostics
-description: Explain a change in Google Ads cost per acquisition across two periods. Separate click price, conversion yield and mix effects. Use after a CPA movement is known, before selecting a bid strategy.
+description: Explain a CPA change between two periods by click price, conversion rate and mix. Use when asked "why did my CPA go up".
 ---
 
 # Locate the source of a CPA change

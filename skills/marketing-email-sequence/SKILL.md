@@ -1,6 +1,6 @@
 ---
 name: marketing-email-sequence
-description: Draft requested follow-up emails and separate opted-in promotional journeys with entry, exit and suppression rules. Use for a signup, demo, resource request or activation flow. Use marketing-content-repurposing for adapting one article across channels. No sending or enrollment.
+description: Write welcome, follow-up or nurture emails with entry, exit and opt-out rules. Use when asked for a "drip campaign" or "trial follow-up emails".
 ---
 
 # Give each email a specific reason to exist

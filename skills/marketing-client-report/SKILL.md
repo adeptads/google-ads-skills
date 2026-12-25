@@ -1,6 +1,6 @@
 ---
 name: marketing-client-report
-description: Draft a decision-ready client update across paid, owned and sales channels using reconciled results and agreed goals. Use the Google Ads weekly report for a single account's metric calculations and attribution analysis for conflicting platform claims.
+description: Write a client update across channels, with results against target and the next decision. Use when asked for a "monthly client report". Not for one Google Ads account (use google-ads-weekly-report).
 ---
 
 # Write the update that makes the next meeting shorter

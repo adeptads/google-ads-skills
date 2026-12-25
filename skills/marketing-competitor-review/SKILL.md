@@ -1,6 +1,6 @@
 ---
 name: marketing-competitor-review
-description: Compare competing offers for one buyer task using dated product pages, plan terms and reproducible workflow examples. Use marketing-citation-gaps for citation sources or marketing-message-testing for live variant results.
+description: Compare your offer with competitors on one buyer task using dated pages and prices. Use when asked "how do we compare to them".
 ---
 
 # Show a buyer where the work differs

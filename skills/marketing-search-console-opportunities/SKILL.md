@@ -1,6 +1,6 @@
 ---
 name: marketing-search-console-opportunities
-description: Prioritize organic search queries with impressions but few clicks, visibility losses or overlapping pages using one or two Google Search Console CSV exports. Use marketing-seo-audit for crawl and indexing issues, and google-ads-search-terms for paid clicks and spend.
+description: Rank Search Console queries with few clicks, lost clicks or competing pages. Use when asked "quick SEO wins" or "why did organic clicks drop".
 ---
 
 # Turn search impressions into page decisions
@@ -12,16 +12,16 @@ Confirm the property, search type, country, device, brand filter and complete da
 From this skill directory with Python 3.9+ and no dependencies, run
 
 ```sh
-python3 scripts/prioritize.py examples/current.csv --previous examples/previous.csv --min-impressions 30
+python3 scripts/prioritize.py examples/current.csv --previous examples/previous.csv --min-impressions 30 --min-drop 3
 ```
 
 Use one UTF-8 comma-separated file per period. The previous period is optional. Include Query or Top queries, Clicks, Impressions and Position or Average position. CTR is recalculated. Use plain whole counts and decimal points. For page data include Page, URL or Landing page in **both** files. Supply one row per query or query-page pair. Never join independent Queries and Pages tabs by row number. Split extra dimensions first.
 
 ## Interpret the JSON
 
-Use these review heuristics in order. The default minimum of 30 impressions is adjustable.
+Use these review rules in order. The 30-impression minimum and three-place drop are this script's defaults, not Google limits. Ask the user what suits their traffic and pass it in. The cut-offs at 10 and 20 assume pages of ten results. Google warns that [a position can mean different things by layout](https://support.google.com/webmasters/answer/7042828?hl=en).
 
-- Investigate a click loss when the prior period meets the minimum and average position worsened by at least three. Check lost destinations, seasonality and the mix of searches.
+- Investigate a click loss when the prior period meets the minimum and average position worsened by at least the chosen drop. Check lost destinations, seasonality and the mix of searches.
 - Hold smaller current samples. Above position number 20, verify the business serves that intent. From over 10 through 20, improve the closest existing page. For positions 1–10 with no clicks, compare the displayed result to the searcher's task. Monitor other rows.
 - Missing rows mean unknown. Check export limits before inferring a loss. Multiple pages merit an intent check before any consolidation. Do not sum their impressions. See [Search Console metric definitions](https://support.google.com/webmasters/answer/7576553?hl=en).
 

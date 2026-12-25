@@ -1,6 +1,6 @@
 ---
 name: google-ads-roas-forecast
-description: Model future Google Ads purchase value, return on ad spend and contribution under explicit price, conversion and margin assumptions. Use for ecommerce sensitivity and break-even questions. Lead-count allocations and pacing are separate tasks.
+description: Project store revenue, ROAS and profit from spend, CPC, order value and margin. Use when asked "what ROAS do I need to break even".
 ---
 
 # Put a margin behind the ROAS target

@@ -1,6 +1,6 @@
 ---
 name: marketing-seo-audit
-description: Diagnose indexability, conflicting canonical URLs, language alternates and internal discovery from site exports or supplied public HTML. Use for technical search visibility problems. Use marketing-search-console-opportunities for query performance and marketing-landing-page-audit for post-click conversion.
+description: Find crawl, indexing, canonical and hreflang problems. Use when asked "why isn't my page on Google" or "technical SEO audit".
 ---
 
 # Find the first broken step between discovery and indexing

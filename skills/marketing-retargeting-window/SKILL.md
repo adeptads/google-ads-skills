@@ -1,6 +1,6 @@
 ---
 name: marketing-retargeting-window
-description: "Plan retargeting intervals from matured aggregate cohorts. Use this for timing and suppression design, not an audit of current ad frequency."
+description: Choose how many days to retarget visitors from conversion delay data. Use when asked "how long should I retarget".
 ---
 
 # Choose a retargeting window from conversion lag

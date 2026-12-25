@@ -1,6 +1,6 @@
 ---
 name: google-ads-landing-page-match
-description: Check how well specific Google Search queries and ads match proposed landing pages. Use for choosing final URLs or finding a broken promise between search and conversion, rather than a general site design audit.
+description: Choose the landing page URL for each search or ad before launch. Use when asked "which page should this ad go to". Not for a live page that doesn't convert (use marketing-landing-page-audit).
 ---
 
 # Follow the promise through the click
