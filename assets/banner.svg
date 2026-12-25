@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" role="img" aria-labelledby="title">
+<title id="title">AdeptAds. Your AI team for Google Ads. A brief becomes a Search campaign with dedicated groups for brake service and tune-ups.</title>
+<rect width="1200" height="380" rx="24" fill="#fff6ed"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#231e1b">
+<g transform="translate(53 46) scale(.145)">  <path fill="#ed311f" d="M118.9,107.93l-29.07,62.29c-.49,1.05-1.54,1.72-2.7,1.72h-47.24c-2.21,0-3.65-2.33-2.66-4.3l53.73-107.45c1.1-2.19,4.22-2.19,5.32,0l22.58,45.16c.41.81.42,1.77.03,2.59ZM104.05,47.35l41.8-8.36c2.39-.48,4.31,1.97,3.28,4.17l-23.24,49.79c-.63,1.35-2.55,1.38-3.21.04l-20.7-41.41c-.88-1.75.15-3.86,2.08-4.25ZM126.26,120.12l24.62,49.24c.59,1.19-.27,2.58-1.6,2.58h-47.59c-1.31,0-2.17-1.36-1.62-2.54l22.98-49.24c.63-1.35,2.55-1.38,3.21-.04ZM83.68,183.41l-15.16,32.48c-.95,2.04-3.73,2.32-5.08.53l-23.09-30.78c-1.47-1.96-.07-4.76,2.38-4.76h39.32c1.31,0,2.17,1.36,1.62,2.54ZM96.61,180.87h61.02c.46,0,.92.11,1.33.31l53.32,26.66c2.7,1.35,1.91,5.4-1.1,5.63l-131.51,10.12c-2.27.17-3.89-2.16-2.92-4.22l17.16-36.78c.49-1.05,1.54-1.72,2.7-1.72ZM162.27,172.19l-32.21-64.41c-.41-.81-.42-1.77-.03-2.59l26.37-56.51c1.09-2.33,4.42-2.28,5.43.09l64.37,150.19c1.09,2.55-1.59,5.07-4.06,3.83l-58.53-29.27c-.58-.29-1.04-.75-1.33-1.33Z"/></g>
+<text x="103" y="76" font-size="26" font-weight="bold">AdeptAds</text>
+<g font-size="57" font-weight="bold" letter-spacing="-2">
+<text x="50" y="167">Your AI team for</text>
+<text x="50" y="229" fill="#dc301c">Google Ads.</text>
+</g>
+<g font-size="23" fill="#5b514b">
+<text x="53" y="292">Build a campaign from a brief.</text>
+<text x="53" y="324">Find the next ad group worth adding.</text>
+</g>
+<rect x="605" y="43" width="540" height="295" rx="17" fill="#f7ddcb"/>
+<rect x="605" y="38" width="540" height="295" rx="17" fill="#fff" stroke="#f1d3bb"/>
+<circle cx="641" cy="75" r="6" fill="#ed311f"/>
+<text x="660" y="82" font-size="20" font-weight="bold">Austin Bike Shop</text>
+<text x="1114" y="81" font-size="18" text-anchor="end" fill="#665953">Search · $35/day</text>
+<path d="M606 108H1144 M876 108V270 M606 270H1144" fill="none" stroke="#e7dfd7"/>
+<g font-size="15" font-weight="bold" fill="#d83221" letter-spacing="1.5">
+<text x="632" y="147">GROUP 01</text><text x="901" y="147">GROUP 02</text>
+</g>
+<g font-size="22" font-weight="bold">
+<text x="632" y="187">Brake repair</text><text x="901" y="187">Tune-ups</text>
+</g>
+<g font-size="17" fill="#574e47">
+<text x="632" y="219">“fix bike brakes”</text><text x="901" y="219">“bike tune up”</text>
+<text x="632" y="246" fill="#2056ac">/brakes</text><text x="901" y="246" fill="#2056ac">/tune-ups</text>
+</g>
+<g fill="#16634b">
+<circle cx="645" cy="302" r="13" fill="#dff6e7"/><path d="m639 302 4 4 8 -9" fill="none" stroke="#16634b" stroke-width="2.5" stroke-linecap="round"/>
+<text x="669" y="308" font-size="18" font-weight="bold">One shared budget</text>
+</g>
+<text x="1114" y="308" text-anchor="end" font-size="17" fill="#665953">Example draft</text>
+</g></svg>

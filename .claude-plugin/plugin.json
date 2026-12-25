@@ -1,0 +1,9 @@
+{
+  "name": "google-ads-skills",
+  "version": "1.0.0",
+  "description": "Plan and expand Google Ads campaigns, audit exports and write client updates.",
+  "author": { "name": "AdeptAds", "url": "https://www.adeptads.ai/" },
+  "homepage": "https://www.adeptads.ai/agents",
+  "repository": "https://github.com/adeptads/google-ads-skills",
+  "license": "MIT"
+}

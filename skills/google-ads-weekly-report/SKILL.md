@@ -1,6 +1,6 @@
 ---
 name: google-ads-weekly-report
-description: Compare two equal Google Ads periods from campaign totals or CSV. Use for a client update, a change in cost per conversion or a weekly PPC performance review without connecting an account.
+description: Compare two equal Google Ads periods from campaign totals or CSV. Use to calculate a weekly PPC summary. Use marketing-client-report for a letter from verified figures or google-ads-cpa-diagnostics for a deeper cost investigation.
 ---
 
 # Explain the change a client will notice
@@ -22,6 +22,8 @@ Calculate CTR as clicks divided by impressions, CPC as spend divided by clicks a
 ## Write the client update
 
 Lead with the business outcome, explain its arithmetic, then give one check that could change the next decision. Separate observed facts from hypotheses. Campaign totals alone cannot identify which queries caused a change. Keep recommendations reversible and leave the account untouched.
+
+> Compare the two weeks in the florist CSV. Show me the cost per inquiry and one check to run before lowering the budget.
 
 For the sample, €600 brought in 15 wedding inquiries, down from 20. Cost per inquiry rose from €30 to €40. The florist paid €0.10 more per click and got four inquiries per 100 clicks instead of five. Check the form submissions against tracked conversions before changing targeting.
 

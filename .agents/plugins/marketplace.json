@@ -1,0 +1,9 @@
+{
+  "name": "adeptads-marketing",
+  "plugins": [{
+    "name": "google-ads-skills",
+    "source": { "source": "local", "path": "./" },
+    "policy": { "installation": "AVAILABLE" },
+    "category": "Business & Operations"
+  }]
+}

@@ -1,6 +1,6 @@
 ---
 name: google-ads-campaign-expansion
-description: Decide whether an existing Google Search campaign needs a new keyword, a separate ad group or no change. Use for expansion plans based on existing ad groups, customer searches, offers and landing pages.
+description: Decide whether an existing Google Search campaign needs a new keyword, a separate ad group or no change. Use for a single opportunity. For a ranked set of market or campaign changes use google-ads-expansion-planner.
 ---
 
 # Expand around what the customer needs next
@@ -20,6 +20,8 @@ Compare each proposed search to the nearest existing ad group.
 For each proposed group, draft a search, a headline, the offer or qualification, the destination and the next action. Use supplied URLs or mark destinations as needed. Check the proposed route against existing ads and exclusions. Distinguish a potential overlap from a confirmed conflict. Never promise exact query routing.
 
 ## Example
+
+> We sell flowers for delivery and now take wedding consultations. Does “wedding florist” need its own group? Show what should stay unchanged.
 
 A florist delivers bouquets and has opened wedding consultations. “Flowers delivered today” already reaches the delivery page. Leave it in place. “Wedding florist” needs a date check and venue details. Propose a separate group with the headline **Check Your Wedding Date** and a link to the consultation form. Confirm availability and the inquiry conversion before recommending launch. If wedding dates are full, defer the new group.
 

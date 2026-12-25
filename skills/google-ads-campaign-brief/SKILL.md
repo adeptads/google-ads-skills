@@ -16,11 +16,11 @@ Give the user a brief they can hand to a campaign builder. Work from the details
 
 ## Return the brief
 
-Start with the goal, audience, market and budget. Then show a compact table of example searches, proposed groups, supported messages, landing pages and actions. Label invented searches as illustrative. Keep missing destinations visible and avoid inventing demand, costs or URLs. Close with the decisions that could change the plan. If one fact blocks useful grouping, ask for that fact first.
+Start with the goal, audience, market and budget. Use **Illustrative search | Ad group | Message and next step | Supplied page** for the intent map. Keep missing destinations visible and avoid inventing demand, costs or URLs. Close with the decisions that could change the plan. If one fact blocks useful grouping, ask for that fact first.
 
 ## Worked example
 
-An Austin plumber wants calls about leaks and water heaters. The supplied pages cover both repairs, the team takes calls on weekdays and both services share US$40 per day.
+> Draft a brief for an Austin plumber. We want calls about leaks and water heaters, have a page for each repair and answer weekdays only. Both services share US$40 per day.
 
 | Illustrative search | Ad group | Message and next step | Supplied page |
 | --- | --- | --- | --- |

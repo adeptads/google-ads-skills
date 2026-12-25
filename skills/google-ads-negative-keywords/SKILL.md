@@ -7,6 +7,8 @@ description: Check proposed Google Search negative keywords against high-value s
 
 Ask for the proposed negatives, the intended scope, irrelevant examples and buyer searches that must remain eligible. Include converting queries, valuable services and relevant brand terms in the protected set. A high-cost row without a conversion is a reason to review the search. Check the same search across groups, whether recent leads have had time to register and whether hiring, support or training is a goal.
 
+> We sell bouquets, not recruiting services. Compare excluding “florist” and “florist jobs” against “wedding florist”, “florist jobs near me” and “weekend florist jobs”.
+
 ## Test the actual match type
 
 Use [Google’s Search negative keyword rules](https://support.google.com/google-ads/answer/2453972?hl=en) to compare each candidate with every supplied search in scope.

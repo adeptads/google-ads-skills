@@ -18,9 +18,19 @@ Start with one customer search, the relevant offer and the action a visitor can 
 
 For a full responsive Search ad, supply 3–15 headlines and 2–4 descriptions. Keep each headline within 30 characters and each description within 90. Optional display path fields allow 15 each. Count spaces and punctuation. Double-width characters count twice. Count the final rendered assets with a deterministic counter when available. Recheck after edits and flag uncertain counts for verification in Google Ads. [Google's responsive Search ad requirements](https://support.google.com/google-ads/answer/7684791?hl=en) cover limits and asset combinations.
 
-Return copyable assets with counts in a separate column. Include the target search, destination if known and any claims withheld. Label an incomplete set clearly. Do not promise approval, higher click-through rates or a specific asset order.
+Return **Ad ID | Asset | Text | Count | Limit | Review note**. Include the target search, destination if known and any claims withheld. Label an incomplete set clearly. Do not promise approval, higher click-through rates or a specific asset order.
+
+For a reproducible local check, run the bundled Python 3.9+ tool from this skill directory.
+
+```sh
+python3 scripts/check.py examples/ads.csv
+```
+
+Use a UTF-8 CSV with ad_id, asset and text columns. Give each ad a unique ID and use one row per headline, description or optional path. Quote text containing commas. This is a review format, separate from Google Ads Editor import files. The output lists counts by ad, character units by row and issues. Exit 0 means the static checks passed, 1 means review the issues and 2 means invalid input. The local Unicode width estimate and duplicate review do not predict platform acceptance or resolve dynamic insertion.
 
 ## Worked example
+
+> Write a responsive Search ad for pipe leaks in Austin. The team takes weekday calls. Avoid arrival promises and check the character counts.
 
 The user confirms Austin pipe leak repair and weekday phone coverage. The search is “plumber for a leaking pipe Austin” and the supplied destination is /leak-repair.
 

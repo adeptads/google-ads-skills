@@ -1,63 +1,95 @@
-# Google Ads skills for Claude Code and Codex
+![AdeptAds. Your AI team for Google Ads. Build a campaign from a brief and find the next ad group worth adding.](assets/banner.svg)
 
-Six free agent skills for planning Google Search campaigns, writing ads, reviewing search terms and explaining changes in performance. Use a brief or a CSV. No ad account, API key or AdeptAds subscription required.
+# Google Ads and marketing skills for Claude Code and Codex
 
-**Would you block “wedding florist”?** An ad group with no conversions spent $25.50 on that search. A second group tells a different story.
+**60 free skills · 4 specialist agents for Claude Code · 6 local tools**
 
-| Search | Ad group | Spend | Inquiries |
-| --- | --- | ---: | ---: |
-| wedding florist | Delivery | $25.50 | 0 |
-| wedding florist | Weddings | $34.50 | 3 |
+Give your assistant a website, a few notes or an export. Get a campaign plan with ads for each service, see which searches deserve their own group, or turn a performance change into a client decision. Start with sample data. No ad account, API key or AdeptAds subscription required for the skills.
 
-A campaign-wide exclusion would also block the search that brought in three inquiries. Keep the term, check which ad sends couples to the wedding page and review two job searches that cost $32. [Try the sample CSV](skills/google-ads-search-terms/examples/florist-en.csv) or [open the browser analyzer](https://www.adeptads.ai/tools/google-ads-search-terms-analyzer).
+[Browse all 60 skills](CATALOG.md) · [Install](#install) · [Download all](https://github.com/adeptads/google-ads-skills/raw/main/downloads/all-skills.zip) · [Try the free browser tools](https://www.adeptads.ai/tools)
 
-## Pick a skill
+## Start with one job
 
-| I want to… | Skill | What I get |
+| Your request | Start here | Take away |
 | --- | --- | --- |
-| Turn client notes into a plan | [Campaign brief](skills/google-ads-campaign-brief/SKILL.md) | Searches grouped by offer, landing page and customer action |
-| Write responsive Search ads | [Ad copy](skills/google-ads-ad-copy/SKILL.md) | Headlines and descriptions with character counts and claims to verify |
-| Find expensive searches without losing buyers | [Search terms](skills/google-ads-search-terms/SKILL.md) | Spend and conversions by query with the original ad groups |
-| Test an exclusion | [Negative keywords](skills/google-ads-negative-keywords/SKILL.md) | Unwanted searches covered, valuable searches at risk and a proposed scope |
-| Expand an existing campaign | [Campaign expansion](skills/google-ads-campaign-expansion/SKILL.md) | A decision between a keyword, a separate ad group and no change |
-| Explain a change in cost per lead | [Weekly report](skills/google-ads-weekly-report/SKILL.md) | A two-period comparison, client update and next check |
-
-## Practice with the AdeptAds blog
-
-1. **Plan the bike shop campaign.** Read [what to automate in Google Ads setup](https://www.adeptads.ai/blog/13-google-ads-campaign-setup-automation). Use **Campaign brief** and **Ad copy** to draft a repair ad. Which client answer would change whether you include searches for replacement parts?
-2. **Separate shoppers from repair customers.** In [the agency workflow](https://www.adeptads.ai/blog/15-ai-google-ads-campaign-generator-for-agencies), the shop also sells parts. Use **Campaign expansion** and **Negative keywords** to route each search to the right page. Test whether excluding “brake pads” would also block “brake pads installed near me”.
-3. **Decide what needs a human check.** Read [where judgment matters in PPC](https://www.adeptads.ai/blog/10-ai-driven-ppc). Use **Weekly report** to explain the florist’s higher cost per inquiry. With **Search terms**, find a query worth investigating. The two samples are separate exercises, so one cannot establish the cause of the other.
+| “Build a Search campaign for this bike shop.” | [Campaign builder](skills/google-ads-campaign-builder/SKILL.md) | A shared budget, keyword groups, ads, pages and launch checks. [See the example](examples/bike-shop/) |
+| “Where can this account grow?” | [Expansion planner](skills/google-ads-expansion-planner/SKILL.md) | A ranked list of changes, what to preserve and one test worth running |
+| “Which searches can I exclude?” | [Search terms](skills/google-ads-search-terms/SKILL.md) | A list of costly searches and the buyers each exclusion could block. [Try a CSV](#try-the-florist-example) |
+| “Why are leads getting more expensive?” | [CPA diagnostics](skills/google-ads-cpa-diagnostics/SKILL.md) | A breakdown of click costs, conversion rate and tracking changes |
+| “What should I tell my client?” | [Client report](skills/marketing-client-report/SKILL.md) | A short update with the evidence, the uncertainty and the next decision |
 
 ## Install
 
-Choose the skills and assistants you want with the [Skills CLI](https://github.com/vercel-labs/skills).
+**Start small.** Install the two main workflows with the [Skills CLI](https://github.com/vercel-labs/skills). Pick your assistant when prompted.
 
 ```sh
-npx skills add adeptads/google-ads-skills
+npx skills add adeptads/google-ads-skills --skill google-ads-campaign-builder google-ads-expansion-planner
 ```
 
-To start with the search terms skill alone, run `npx skills add adeptads/google-ads-skills --skill google-ads-search-terms`. You can also read any linked SKILL.md and follow it manually. Keep its scripts and examples alongside it when copying a skill.
+**Claude Code** · Install the full plugin with the four read-only specialists.
 
-### Try these prompts
+```sh
+claude plugin marketplace add adeptads/google-ads-skills
+claude plugin install google-ads-skills@adeptads-marketing
+```
 
-> Use the campaign brief skill to plan calls for an Austin plumber. We repair leaks and water heaters, have a page for each service and can spend US$40 a day. We answer weekdays only.
+**Codex** · Install the skill library. Run the specialist steps in sequence or ask Codex to divide the work.
 
-> Draft a responsive Search ad for Austin leak repairs. Calls are answered weekdays. Flag unsupported claims and count each asset.
+```sh
+codex plugin marketplace add adeptads/google-ads-skills
+codex plugin add google-ads-skills@adeptads-marketing
+```
 
-> Run the search terms skill on the English florist example with a $10 review threshold. We sell flowers and do not recruit through ads. Which exclusions would cost us customers?
+Start a fresh session after installation. Choose one installation route to avoid duplicates. In a client that accepts individual skill ZIPs, [download the individual files](https://github.com/adeptads/google-ads-skills/raw/main/downloads/individual-skills.zip), extract the outer archive and select the ZIP for your task. You can also follow any SKILL.md manually.
 
-> Compare the two weeks in the weekly report example. Tell my client what changed, what we still need to check and which decision should wait.
+## From a brief to two ads
 
-## Run the two local tools
+> Use the campaign builder. We service bikes in Austin, take online bookings for brakes and tune-ups, and have $35 a day total. Weekend appointments are available. We do not sell parts. Have the specialists review each other’s work. Give me a draft only.
 
-The Python tools use the standard library and make no network requests. Run them with Python 3.9 or later from a checkout of this repository.
+| Specialist | What they hand to the next person |
+| --- | --- |
+| [Offer research](agents/offer-researcher.md) | Weekend appointments are confirmed. Same-day repair is unverified. |
+| [Search strategy](agents/search-strategist.md) | “Fix bike brakes” goes to `/brakes`. “Bike tune up” goes to `/tune-ups`. Both share one $35 budget. |
+| [Copywriting](agents/search-copywriter.md) | “Book a Brake Check” and “Book Your Tune-Up Online” match different booking needs. [See all 10 assets](examples/bike-shop/ads.csv) |
+| [Implementation review](agents/implementation-reviewer.md) | Keep “brake pad installation” eligible. Check both pages and confirm a completed booking is counted before launch. |
+
+[Open a sample review PDF](examples/bike-shop/preview.pdf) · [Edit a plan in the browser](https://www.adeptads.ai/google-ads-campaign-generator) · [Watch a campaign build](https://www.adeptads.ai/guides/google-ads-campaign-walkthrough)
+
+## Grow without rebuilding
+
+> Use the expansion planner. Our florist has capacity for three wedding consultations, but delivery is full. Which one change should we review first? Leave the account untouched.
+
+[The worked example](examples/expansion.md) separates four decisions that often get lumped together. Keep searches already served well. Add keywords where an existing ad fits. Plan a new group when the buyer needs a different page. Check a new market separately.
+
+**Ready to build in Google Ads?** The separate [AdeptAds integration](https://github.com/adeptads/agent-skills) connects your assistant to specialized AI agents for research, strategy, ad production and implementation. New campaigns are created paused for review. New groups and keywords on an enabled campaign can serve immediately. Proposed locations require dashboard approval. Confirm the exact scope first. Account access and plan limits apply.
+
+## Pick a collection
+
+| Pack | What you can do | Download |
+| --- | --- | --- |
+| [Campaign creation](CATALOG.md#create-a-campaign) · 12 | Research offers, structure ad groups, write and check ads, localize a launch | [ZIP](downloads/create.zip) |
+| [Expansion](CATALOG.md#expand-an-existing-campaign) · 9 | Review intent, overlap, exclusions, quality, locations and tests | [ZIP](downloads/expand.zip) |
+| [Performance](CATALOG.md#audit-and-report) · 14 | Audit tracking, pacing, bidding, forecasts, tests and client reporting | [ZIP](downloads/performance.zip) |
+| [SEO and AI visibility](CATALOG.md#seo-and-ai-visibility) · 9 | Find query opportunities, audit answer citations and improve destination pages | [ZIP](downloads/organic.zip) |
+| [Creative](CATALOG.md#creative-and-customer-research) · 7 | Evaluate messages, plan a demo, compare creators and follow up with customers | [ZIP](downloads/creative.zip) |
+| [Channels](CATALOG.md#compare-channels) · 9 | Review Meta, Microsoft, TikTok and Reddit exports, compare attribution and plan spend | [ZIP](downloads/channels.zip) |
+
+The packs work from briefs and exports. They do not connect to the ad platforms. Pick the [specific skill for your question](CATALOG.md) or see [how the skills are written and tested](SKILL-STANDARD.md).
+
+## Try the florist example
+
+**Would you exclude “wedding florist”?** One ad group spent $25.50 on that search with zero inquiries. Another spent $34.50 and got three. A campaign-wide exclusion would have blocked the buyers too.
 
 ```sh
 git clone https://github.com/adeptads/google-ads-skills.git
 cd google-ads-skills
 python3 skills/google-ads-search-terms/scripts/review.py skills/google-ads-search-terms/examples/florist-en.csv --locale en --currency USD --threshold 10
-python3 skills/google-ads-weekly-report/scripts/compare.py skills/google-ads-weekly-report/examples/florist.csv
 ```
+
+The five rows reconcile to $152, 54 clicks and seven conversions. Protect the wedding query. Check two job searches worth $32 if the florist is not recruiting. [Open the analyzer](https://www.adeptads.ai/tools/google-ads-search-terms-analyzer) or [run the other local tools](docs/local-tools.md).
+
+<details>
+<summary>Sample exports and browser tools in seven languages</summary>
 
 **Search terms** accepts UTF-8 CSV or TSV with localized headers for search term, clicks, cost and conversions. Include the ad group, campaign and currency columns when available. Pick the locale that matches the number format. The threshold flags searches for review and never creates a negative keyword.
 
@@ -71,14 +103,14 @@ python3 skills/google-ads-weekly-report/scripts/compare.py skills/google-ads-wee
 | [日本語](skills/google-ads-search-terms/examples/florist-ja.csv) | ja | JPY | 1000 | [ガイド](https://www.adeptads.ai/ja/ガイド/google広告のキャンペーンを拡張) · [分析ツール](https://www.adeptads.ai/ja/ツール/google広告-検索語句分析) |
 | [简体中文](skills/google-ads-search-terms/examples/florist-zh-Hans.csv) | zh-Hans | CNY | 50 | [指南](https://www.adeptads.ai/zh-Hans/指南/扩展-google-ads-广告系列) · [分析工具](https://www.adeptads.ai/zh-Hans/工具/google-ads-搜索字词分析) |
 
-**Weekly report** reads [two rows of totals](skills/google-ads-weekly-report/examples/florist.csv) with ISO dates and plain decimal numbers. The example shows how €600 in spend produced 20 inquiries one week and 15 the next. Cost per inquiry rose from €30 to €40. The script checks for equal, non-overlapping periods and a consistent currency and goal.
+</details>
 
-All examples are synthetic. Keep real exports out of source control. If an AI assistant processes your data, its own privacy settings apply. Run the local scripts yourself to keep the files and output on your device.
+## Practice with the AdeptAds blog
 
-## Build the campaign
+1. **Plan the bike shop campaign.** Read [what to automate in Google Ads setup](https://www.adeptads.ai/blog/13-google-ads-campaign-setup-automation). Use **Campaign brief** and **Ad copy** to draft a repair ad. Which client answer would change whether you include searches for replacement parts?
+2. **Separate shoppers from repair customers.** In [the agency workflow](https://www.adeptads.ai/blog/15-ai-google-ads-campaign-generator-for-agencies), the shop also sells parts. Use **Campaign expansion** and **Negative keywords** to route each search to the right page. Test whether excluding “brake pads” would also block “brake pads installed near me”.
+3. **Decide what needs a human check.** Read [where judgment matters in PPC](https://www.adeptads.ai/blog/10-ai-driven-ppc). Use **Weekly report** to explain the florist’s higher cost per inquiry. With **Search terms**, find a query worth investigating. The two samples are separate exercises, so one cannot establish the cause of the other.
 
-These skills prepare decisions and leave your account unchanged. [AdeptAds](https://www.adeptads.ai/google-ads-campaign-generator) brings specialized AI agents together to research an offer, plan ad groups, write the ads and create a paused campaign for review. To work in a connected account, use the separate [AdeptAds agent integration](https://github.com/adeptads/agent-skills). Account access and plan limits apply there.
+All examples are synthetic. Local scripts use the Python standard library and make no network requests. Your AI client has its own data settings. Keep private exports out of source control and use anonymized data when sharing.
 
-[Free Google Ads tools](https://www.adeptads.ai/tools) · [Watch a campaign build](https://www.adeptads.ai/guides/google-ads-campaign-walkthrough) · [MIT license](LICENSE)
-
-Run the tests with `python3 -B -m unittest discover -s tests`.
+[MIT license](LICENSE) · [Contributing](CONTRIBUTING.md) · [AdeptAds for connected accounts](https://github.com/adeptads/agent-skills)

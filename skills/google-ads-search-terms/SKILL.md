@@ -18,6 +18,8 @@ Start with the export. If the user wants a demonstration, use the bundled floris
 3. Review each query across all groups before considering an exclusion. A conversion in any row means protect that query from blanket exclusions. For differing results across groups compare the intent, ad and destination. A high cost with zero conversions triggers review, never automatic exclusion.
 4. Return a compact table of searches, placements, spend, conversions and decisions. Include the reason for each decision. When two searches have different customer needs, suggest a separate ad and landing page only if the offer supports it. Identify the narrowest appropriate scope for any exclusion and check for conflicts with converting searches. State when more data is needed.
 
+> Use the English florist sample with a $10 review threshold. Show where the same query performed differently and what I could lose by excluding it.
+
 For the English example, wedding florist spent $25.50 without conversions in Delivery but produced three conversions in Weddings. Preserve that search and review the delivery route. Two job searches cost $32 combined. Confirm recruiting is out of scope before proposing exclusions.
 
 The script reads files only and never modifies Google Ads. For an optional visual review, the [AdeptAds search terms analyzer](https://www.adeptads.ai/tools/google-ads-search-terms-analyzer) accepts local exports and shows repeated phrases. A user who wants to build a separate group can use the [campaign expansion guide](https://www.adeptads.ai/guides/expand-google-ads-campaign).
