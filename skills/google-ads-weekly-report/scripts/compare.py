@@ -91,7 +91,7 @@ def change(label, before, after):
     if label.endswith("(%)"):
         return f"{after - before:+.2f} pp"
     if not before:
-        return "—"
+        return f"{after - before:+.2f} absolute"
     return f"{(after - before) * 100 / before:+.2f}%"
 
 

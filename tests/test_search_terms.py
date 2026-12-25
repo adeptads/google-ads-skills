@@ -50,3 +50,12 @@ class SearchTermTests(unittest.TestCase):
                     "USD",
                     Decimal(1),
                 )
+
+    def test_first_column_summary_label(self):
+        header = "Status,Search term,Clicks,Cost,Conversions\n"
+        rows = "Added,delivery,3,12,1\nTotal: Search terms,,3,12,1\n合計：検索語句\n"
+        (query,) = review(io.StringIO(header + rows), "en", "USD", Decimal(10))
+        self.assertEqual(query["term"], "delivery")
+        self.assertEqual(query["cost"], 12)
+        with self.assertRaises(ValueError):
+            review(io.StringIO(header + "Added,,3,12,1"), "en", "USD", Decimal(10))

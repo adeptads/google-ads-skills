@@ -18,6 +18,9 @@ HEADERS = {
     "currency": "Currency|Currency code|Währung|Währungscode|Moneda|Código de moneda|Devise|Code de la devise|Para birimi|Para birimi kodu|通貨|通貨コード|币种|货币代码",
 }
 LOCALES = ("en", "de", "es", "fr", "tr", "ja", "zh-Hans")
+TOTAL = re.compile(
+    r"^(total|gesamt|gesamtsumme|toplam|总计|合计|总和|総計|合計)\s*:", re.I
+)
 
 
 def normalize(text):
@@ -59,9 +62,13 @@ def records(stream):
                 continue
             if any(columns.count(k) > 1 for k in set(columns) if k):
                 raise ValueError("duplicate metric or dimension column")
+            term_column = columns.index("term")
             reader = csv.reader(stream, delimiter=delimiter, strict=True)
             for row in reader:
                 if not any(v.strip() for v in row):
+                    continue
+                term = normalize(row[term_column]) if term_column < len(row) else ""
+                if TOTAL.match(term or normalize(row[0])):
                     continue
                 if len(row) != len(columns):
                     raise ValueError(
@@ -80,10 +87,6 @@ def review(stream, locale, currency, threshold):
     queries = {}
     for line, row in records(stream):
         term = normalize(row["term"])
-        if re.match(
-            r"^(total|gesamt|gesamtsumme|toplam|总计|合计|総計|合計)\s*:", term, re.I
-        ):
-            continue
         if not term or term == "--":
             raise ValueError(f"line {line}: missing search term")
         if row.get("currency", currency).strip().upper() != currency:

@@ -33,12 +33,19 @@ class ReportTests(unittest.TestCase):
                     result["Cost per conversion"],
                     1200 if conversions == "0.5" else None,
                 )
-        self.assertEqual(lib["change"]("Clicks", 0, 3), "—")
+        self.assertEqual(lib["change"]("Clicks", 0, 3), "+3.00 absolute")
         _, empty = lib["parse"](
             io.StringIO(data.replace("600,12500,375,15", "0,0,0,0"))
         )
         for name in ("Cost per click", "CTR (%)", "Conversions per click (%)"):
             self.assertIsNone(lib["metrics"](empty)[name])
+
+    def test_absolute_change_from_zero(self):
+        source = data.replace(",20\n", ",0\n").replace(",15\n", ",42.50\n")
+        output = lib["compare"](io.StringIO(source))
+        self.assertIn("| Conversions | 0 | 42.50 | +42.50 absolute |", output)
+        self.assertIn("| Conversions per click (%) | 0 | 11.33 | +11.33 pp |", output)
+        self.assertEqual(lib["change"]("Conversions", None, 4), "—")
 
     def test_noncomparable_inputs(self):
         for old, new in (
