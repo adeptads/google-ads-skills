@@ -44,8 +44,8 @@ PACKS = {
     ),
     "channels": (
         "Compare channels",
-        "Review Meta, Microsoft, TikTok and Reddit ads and decide where the next budget goes.",
-        "meta-ads-audit audience-overlap retargeting-window microsoft-search tiktok-ads reddit-ads "
+        "Review Microsoft, TikTok and Reddit ads and decide where the next budget goes.",
+        "audience-overlap retargeting-window microsoft-search tiktok-ads reddit-ads "
         "channel-mix attribution conversion-paths",
     ),
 }

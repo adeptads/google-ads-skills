@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Removed
+
+- `marketing-meta-ads-audit`. It did not fit a Google Ads library, so the library now has 59 skills.
+
 ## 1.1.0 - 2026-12-25
 
 ### Changed

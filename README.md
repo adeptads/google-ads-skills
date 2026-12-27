@@ -6,7 +6,7 @@ Give your assistant a website, a few notes or an export. Get a Search campaign d
 
 When the draft is ready, [AdeptAds can build the campaign in Google Ads](https://www.adeptads.ai/guides/claude-google-ads?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=readme_top), paused for your review.
 
-**60 free skills · 4 specialist agents for Claude Code · 6 local tools** · [Browse all](CATALOG.md) · [Download](https://github.com/adeptads/google-ads-skills/releases/latest/download/all-skills.zip) · [Free browser tools](https://www.adeptads.ai/tools?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=readme_top)
+**59 free skills · 4 specialist agents for Claude Code · 6 local tools** · [Browse all](CATALOG.md) · [Download](https://github.com/adeptads/google-ads-skills/releases/latest/download/all-skills.zip) · [Free browser tools](https://www.adeptads.ai/tools?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=readme_top)
 
 ## Would you exclude “wedding florist”?
 
@@ -26,9 +26,9 @@ npx skills add adeptads/google-ads-skills --skill google-ads-campaign-builder go
 
 > Use the campaign builder. We service bikes in Austin, take online bookings for brakes and tune-ups, and have $35 a day total. Weekend appointments are available. We do not sell parts. Give me a draft first.
 
-Fewer skills keep every description visible on models with a 200K context window. With all 60, Claude Code [drops descriptions that don’t fit](https://code.claude.com/docs/en/skills).
+Fewer skills keep every description visible on models with a 200K context window. With all 59, Claude Code [drops descriptions that don’t fit](https://code.claude.com/docs/en/skills).
 
-**Claude Code.** All 60 skills and the four read-only specialists.
+**Claude Code.** All 59 skills and the four read-only specialists.
 
 ```sh
 claude plugin marketplace add adeptads/google-ads-skills
@@ -37,7 +37,7 @@ claude plugin install adeptads-marketing-skills@adeptads-marketing
 
 > Use the campaign builder and have the four specialists review each other’s work. We service bikes in Austin, take online bookings for brakes and tune-ups, and have $35 a day total. Weekend appointments are available. We do not sell parts. Give me a draft first.
 
-**Codex.** All 60 skills. One assistant runs the specialist steps in order.
+**Codex.** All 59 skills. One assistant runs the specialist steps in order.
 
 ```sh
 codex plugin marketplace add adeptads/google-ads-skills
@@ -133,7 +133,7 @@ Use a UTF-8 CSV or TSV with search term, clicks, cost and conversions. Include t
 | [Performance](CATALOG.md#audit-and-report) · 14 | Audit tracking, pacing, bidding, forecasts, tests and client reporting | [ZIP](https://github.com/adeptads/google-ads-skills/releases/latest/download/performance.zip) |
 | [SEO and AI visibility](CATALOG.md#seo-and-ai-visibility) · 9 | Find query opportunities, audit answer citations and improve destination pages | [ZIP](https://github.com/adeptads/google-ads-skills/releases/latest/download/organic.zip) |
 | [Creative](CATALOG.md#creative-and-customer-research) · 7 | Evaluate messages, plan a demo, compare creators and follow up with customers | [ZIP](https://github.com/adeptads/google-ads-skills/releases/latest/download/creative.zip) |
-| [Channels](CATALOG.md#compare-channels) · 9 | Review Meta, Microsoft, TikTok and Reddit exports, compare attribution and plan spend | [ZIP](https://github.com/adeptads/google-ads-skills/releases/latest/download/channels.zip) |
+| [Channels](CATALOG.md#compare-channels) · 8 | Review Microsoft, TikTok and Reddit exports, compare attribution and plan spend | [ZIP](https://github.com/adeptads/google-ads-skills/releases/latest/download/channels.zip) |
 
 [How the skills are written and tested](SKILL-STANDARD.md)
 

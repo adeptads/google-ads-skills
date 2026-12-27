@@ -94,7 +94,6 @@ Open a workflow for the inputs, decision rules and a worked example. Each pack w
 
 | Skill | Job |
 | --- | --- |
-| [meta-ads-audit](skills/marketing-meta-ads-audit/SKILL.md) | Find the first measurable break in a Meta campaign |
 | [audience-overlap](skills/marketing-audience-overlap/SKILL.md) | Quantify duplicated reach without identifying people |
 | [retargeting-window](skills/marketing-retargeting-window/SKILL.md) | Choose a retargeting window from conversion lag |
 | [microsoft-search](skills/marketing-microsoft-search/SKILL.md) | Decide which Google Search ideas to test on Microsoft |
