@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 1.1.1 - 2026-12-30
+
+### Changed
+
+- Clarified how free skills help you draft campaigns and plan expansions, and how the connected AdeptAds plugin implements that work in Google Ads.
 
 ### Removed
 

@@ -4,7 +4,7 @@
 
 Give your assistant a website, a few notes or an export. Get a Search campaign draft, a ranked next step for a running campaign, or a client update. **No ad account needed for the skills.**
 
-When the draft is ready, [AdeptAds can build the campaign in Google Ads](https://www.adeptads.ai/guides/claude-google-ads?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=readme_top), paused for your review.
+When the draft is ready, [run AdeptAds’ proprietary workflows to create or expand your campaign in Google Ads](https://www.adeptads.ai/guides/claude-google-ads?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=readme_top). In one [recorded test](https://www.adeptads.ai/guides/google-ads-campaign-walkthrough?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=creation), specialist agents built **5 ad groups and 15 Search ads in about 8 minutes**. We estimate 3–5 hours by hand, before final review.
 
 **59 free skills · 4 specialist agents for Claude Code · 6 local tools** · [Browse all](CATALOG.md) · [Download](https://github.com/adeptads/google-ads-skills/releases/latest/download/all-skills.zip) · [Free browser tools](https://www.adeptads.ai/tools?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=readme_top)
 
@@ -73,7 +73,11 @@ codex plugin add adeptads-marketing-skills@adeptads-marketing
 
 ## Build it in Google Ads
 
-The connected AdeptAds plugin takes your brief to a team of specialized AI agents. They research the offer, plan the ad groups, write the ads and set up the campaign in your account.
+The [connected AdeptAds plugin](https://www.adeptads.ai/agents?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=connected_workflows) runs proprietary workflows for **campaign creation and expansion**. Share a brief to have specialist AI agents research your offer, group keywords, write ads and build the campaign in your account. Already advertising repairs? Ask the team to add a separate ad group for parts buyers while keeping your repair ads focused on appointments.
+
+For ongoing improvements, configure **Autopilot** in the AdeptAds dashboard on a paid plan. It reviews results and recommends changes. You approve budget changes and expansion.
+
+[Try the free workflows in your browser](https://www.adeptads.ai/google-ads-skills?utm_source=github&utm_medium=referral&utm_campaign=google_ads_skills&utm_content=examples#examples) or install the connected plugin below.
 
 **Claude Code.** One command, from the marketplace you added above. If you installed another way, run its `marketplace add` line first.
 

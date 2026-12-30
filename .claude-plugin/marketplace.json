@@ -18,7 +18,7 @@
         "url": "https://github.com/adeptads/agent-skills.git",
         "path": "plugins/claude/adeptads-google-ads"
       },
-      "description": "Create and expand campaigns in your own Google Ads account. New campaigns arrive paused. Needs an AdeptAds account with trial or plan credits."
+      "description": "Run AdeptAds’ proprietary workflows to create and expand Google Ads campaigns. Specialist AI agents research keywords, write ads and build ad groups in your connected account. Requires trial or paid credits."
     }
   ],
   "renames": {
